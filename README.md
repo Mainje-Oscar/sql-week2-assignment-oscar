@@ -1,6 +1,6 @@
 # SQL Week 2 Assignment
 
-**Name:** Oscar Ndunde Mainje  
+**Name:** Oscar Mainje  
 **Date:** 18/7/2026  
 **Database:** PostgreSQL  
 
